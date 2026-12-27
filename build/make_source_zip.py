@@ -16,6 +16,8 @@ INCLUDE = [
     ".gitattributes",
     "LICENSE",
     "README.md",
+    "docs/support/wechat.png",
+    "docs/support/alipay.png",
     "build_exe.cmd",
     "qw",
     "tests",

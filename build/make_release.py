@@ -17,6 +17,8 @@ PAYLOAD = {
     "LICENSE": ROOT / "LICENSE",
     "SOURCES.txt": ROOT / "data" / "SOURCES.txt",
     "qwerty-learner-LICENSE.txt": ROOT / "data" / "qwerty-learner-LICENSE.txt",
+    "docs/support/wechat.png": ROOT / "docs/support/wechat.png",
+    "docs/support/alipay.png": ROOT / "docs/support/alipay.png",
 }
 
 
@@ -29,6 +31,7 @@ def smoke() -> int:
 def assemble() -> None:
     REL.mkdir(parents=True, exist_ok=True)
     for name, source in PAYLOAD.items():
+        (REL / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, REL / name)
     print("copied exe ->", REL)
 

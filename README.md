@@ -1,8 +1,12 @@
 # QuietWords
 
-QuietWords 是一款适用于 Windows 的离线背单词工具。鼠标移到屏幕边缘的小条上就能看词，移开后自动收起。它会根据每次回忆的结果调整复习时间。
+一款适用于 Windows 的离线背单词工具。鼠标移到屏幕边缘的小条上就能看词，移开后自动收起。QuietWords 会根据每次回忆的结果调整复习时间。
 
-[快速开始](#30-秒开始) · [快捷键](#快捷键) · [反馈问题](https://github.com/fovell2022/QuietWords/issues) · [代码许可](LICENSE) · [词表来源](data/SOURCES.txt)
+**[下载 QuietWords.exe（Windows 64 位）](https://github.com/fovell2022/QuietWords/releases/latest/download/QuietWords.exe)** · [下载完整 ZIP 包](https://github.com/fovell2022/QuietWords/releases/download/v1.1.2/QuietWords-1.1.2-win64.zip) · [全部版本](https://github.com/fovell2022/QuietWords/releases)
+
+免安装，无需 Python。把 `QuietWords.exe` 放在一个可写的文件夹里，双击即可运行。
+
+[快速开始](#30-秒开始) · [快捷键](#快捷键) · [打赏支持](#打赏支持) · [反馈问题](https://github.com/fovell2022/QuietWords/issues) · [代码许可](LICENSE) · [词表来源](data/SOURCES.txt)
 
 内置四级、六级、雅思、托福和六本专业词库。卡片可以吸附在屏幕边缘，悬停时才展开。学习记录只保存在本机，离线可用。
 
@@ -26,7 +30,7 @@ QuietWords 是一款适用于 Windows 的离线背单词工具。鼠标移到屏
 
 ## 30 秒开始
 
-**拿到发布版（QuietWords.exe）**：双击即可，目标电脑不用装 Python、不用装任何运行库。
+**直接使用**　[下载最新版 EXE](https://github.com/fovell2022/QuietWords/releases/latest/download/QuietWords.exe) 并双击运行。如果下载的是 ZIP 包，请先解压。程序会在同一目录下创建 `data` 文件夹，用来保存设置和学习进度。
 
 **用源码跑**（Windows、Python 3.9+，只用标准库）
 
@@ -92,7 +96,7 @@ qw/theme.py           配色与控件
 qw/config.py          设置读写
 qw/winutil.py         Win32 小工具
 qw/about.py           版本 / 作者 / 日期
-assets/               可选本地图片（不随仓库或发布包分发）
+docs/support/         README 中的微信和支付宝打赏二维码
 data/starter.tsv      示例词（首启导入）
 data/*.tsv            考试和专业词表、升级比对数据
 data/SOURCES.txt      词表来源与许可
@@ -130,7 +134,15 @@ python build/make_source_zip.py
 - 作者：金承
 - 版本 v1.1.2（2026-12-27）
 
-开源版不包含个人收款码。源码运行时可选的本地图片目录 `assets/` 已从 Git、源码包和默认构建中排除。
+## 打赏支持
+
+如果 QuietWords 帮你养成了每天背几个单词的习惯，欢迎请作者喝杯咖啡。打赏完全自愿，所有功能都可以免费使用。
+
+| 微信支付 | 支付宝 |
+| :---: | :---: |
+| <img src="docs/support/wechat.png" alt="微信支付打赏二维码" width="208"> | <img src="docs/support/alipay.png" alt="支付宝打赏二维码" width="208"> |
+
+扫码后请先核对收款方。也欢迎给项目点个 Star，或通过 [Issues](https://github.com/fovell2022/QuietWords/issues) 告诉我哪里还可以改进。
 
 ## 卡片怎么用
 
