@@ -1,0 +1,128 @@
+algorithm	/ˈælɡəˌrɪðəm/	n. 算法	This algorithm sorts names by length.
+variable	/ˈveriəbəl/	n. 变量	Store the total in a variable.
+constant	/ˈkɑnstənt/	n. 常量	Define a constant for the file size limit.
+integer	/ˈɪntɪdʒər/	n. 整数；整型数	The function returns an integer.
+string	/strɪŋ/	n. 字符串	The name is stored as a string.
+boolean	/ˈbuliən/	adj. 布尔型的；只有真、假两种取值的	A boolean flag controls the sound.
+array	/əˈreɪ/	n. 数组	Read the first element of the array.
+loop	/lup/	n. 循环	The loop stops when the list is empty.
+function	/ˈfʌŋkʃən/	n. 函数	Call this function to save a file.
+parameter	/pəˈræmətər/	n. 参数；形参	The function has an optional parameter.
+argument	/ˈɑrɡjəmənt/	n. 调用时传入的实参	Pass the file name as an argument.
+recursion	/rɪˈkɜrʒən/	n. 递归	We use recursion to walk the tree.
+syntax	/ˈsɪntæks/	n. 语法；句法	The editor highlights syntax errors.
+expression	/ɪkˈspreʃən/	n. 表达式	This expression evaluates to zero.
+exception	/ɪkˈsepʃən/	n. 异常	The parser throws an exception.
+debug	/diˈbʌɡ/	v. 调试；排查程序错误	I used a small example to debug the code.
+object	/ˈɑbdʒekt/	n. 对象	Each object has a unique name.
+class	/klæs/	n. 类	The class defines two methods.
+instance	/ˈɪnstəns/	n. 实例	Create an instance of the class.
+method	/ˈmeθəd/	n. 对象或类的方法	This method updates the display.
+attribute	/ˈætrɪˌbjut/	n. 属性	The color attribute is optional.
+inheritance	/ɪnˈherətəns/	n. 继承	Use inheritance to extend a base class.
+interface	/ˈɪntərˌfeɪs/	n. 接口；交互界面	Both classes implement the same interface.
+module	/ˈmɑdʒul/	n. 模块	Import the math module.
+library	/ˈlaɪˌbreri/	n. 程序库	The library supports several image formats.
+framework	/ˈfreɪmˌwɜrk/	n. 软件框架	We chose a lightweight web framework.
+compiler	/kəmˈpaɪlər/	n. 编译器	The compiler issued a warning.
+interpreter	/ɪnˈtɜrprətər/	n. 解释器	The interpreter runs the script.
+source code	/sɔrs koʊd/	n. 源代码	The source code includes comments.
+dependency	/dɪˈpendənsi/	n. 依赖项；依赖关系	A missing dependency broke the build.
+repository	/rɪˈpɑzəˌtɔri/	n. 代码仓库	The repository contains all the tests.
+version control	/ˈvɜrʒən kənˈtroʊl/	n. 版本控制	Version control tracks changes to files.
+data structure	/ˈdeɪtə ˈstrʌktʃər/	n. 数据结构	Choose a data structure for fast lookups.
+linked list	/lɪŋkt lɪst/	n. 链表	Add a node to the linked list.
+stack	/stæk/	n. 栈；后进先出的数据结构	Push the value onto the stack.
+queue	/kju/	n. 队列	The queue holds pending requests.
+heap	/hip/	n. 堆；堆内存	The object lives on the heap.
+tree	/tri/	n. 树形结构	The root sits at the top of the tree.
+graph	/ɡræf/	n. 由顶点和边组成的图	This graph represents a road network.
+node	/noʊd/	n. 节点	Each node has two children.
+edge	/edʒ/	n. 图中连接顶点的边	An edge connects two nodes.
+hash table	/hæʃ ˈteɪbəl/	n. 哈希表；散列表	The hash table maps names to scores.
+binary search	/ˈbaɪˌneri sɜrtʃ/	n. 二分查找	Use binary search on the sorted list.
+complexity	/kəmˈpleksəti/	n. 复杂度	The algorithm has linear time complexity.
+database	/ˈdeɪtəˌbeɪs/	n. 数据库	We keep user settings in a local database.
+query	/ˈkwɪri/	n. 查询；v. 检索	The query returned six rows.
+index	/ˈɪnˌdeks/	n. 索引；下标	An index speeds up this query.
+schema	/ˈskimə/	n. 数据库模式；结构定义	The schema defines three tables.
+primary key	/ˈpraɪˌmeri ki/	n. 主键	The table uses an ID as its primary key.
+foreign key	/ˈfɔrən ki/	n. 外键	A foreign key links orders to customers.
+transaction	/trænˈzækʃən/	n. 数据库事务	Both updates run in one transaction.
+rollback	/ˈroʊlˌbæk/	n. 回滚；撤销未提交的更改	A rollback undid the changes.
+backup	/ˈbækˌʌp/	n. 备份；备份副本	Keep a backup of the database.
+operating system	/ˈɑpəˌreɪtɪŋ ˈsɪstəm/	n. 操作系统	The operating system manages memory.
+processor	/ˈprɑˌsesər/	n. 处理器	The processor has eight cores.
+memory	/ˈmeməri/	n. 内存；存储器	The image takes up too much memory.
+cache	/kæʃ/	n. 缓存；高速缓冲存储器	The browser keeps images in a cache.
+buffer	/ˈbʌfər/	n. 缓冲区	The buffer holds incoming data.
+pointer	/ˈpɔɪntər/	n. 指针	The pointer refers to a memory location.
+process	/ˈprɑses/	n. 进程	A separate process handles printing.
+thread	/θred/	n. 线程	The main thread updates the window.
+kernel	/ˈkɜrnəl/	n. 操作系统内核	The kernel schedules tasks.
+concurrency	/kənˈkɜrənsi/	n. 并发；并发性	Concurrency helps a server handle more users.
+deadlock	/ˈdedˌlɑk/	n. 死锁	Two threads are stuck in a deadlock.
+network	/ˈnetˌwɜrk/	n. 网络	The devices share a local network.
+protocol	/ˈproʊtəˌkɑl/	n. 通信协议	The protocol defines the message format.
+packet	/ˈpækɪt/	n. 数据包	Each packet carries a sequence number.
+router	/ˈraʊtər/	n. 路由器	The router forwards packets.
+bandwidth	/ˈbændˌwɪdθ/	n. 带宽	Video calls use more bandwidth.
+latency	/ˈleɪtənsi/	n. 延迟；时延	High latency makes the game feel slow.
+throughput	/ˈθruˌpʊt/	n. 吞吐量	We measure throughput in requests per second.
+server	/ˈsɜrvər/	n. 服务器；服务端	The server hosts a small website.
+client	/ˈklaɪənt/	n. 客户端	The client sends a request.
+domain name	/doʊˈmeɪn neɪm/	n. 域名	The website has a new domain name.
+port	/pɔrt/	n. 端口	The service listens on a local port.
+request	/rɪˈkwest/	n. 请求	The browser sent a request for the image.
+response	/rɪˈspɑns/	n. 响应	The response contains a list of products.
+session	/ˈseʃən/	n. 会话	A session ends when the user signs out.
+endpoint	/ˈendˌpɔɪnt/	n. 端点；接口地址	This endpoint returns the current time.
+timeout	/ˈtaɪmˌaʊt/	n. 超时；超时时限	We set a timeout of five seconds.
+cloud computing	/klaʊd kəmˈpjutɪŋ/	n. 云计算	Cloud computing lets us rent extra capacity.
+virtual machine	/ˈvɜrtʃuəl məˈʃin/	n. 虚拟机	The app runs in a virtual machine.
+container	/kənˈteɪnər/	n. 容器；隔离的应用运行环境	The container includes all required libraries.
+deployment	/dɪˈplɔɪmənt/	n. 部署；上线	Automated tests run before deployment.
+scalability	/ˌskeɪləˈbɪləti/	n. 可扩展性	We tested scalability under heavy traffic.
+load balancing	/loʊd ˈbælənsɪŋ/	n. 负载均衡	Load balancing spreads requests across servers.
+authentication	/ɔˌθentɪˈkeɪʃən/	n. 身份验证	The app supports fingerprint authentication.
+authorization	/ˌɔθərəˈzeɪʃən/	n. 授权；访问权限核验	Authorization determines which files you can edit.
+encryption	/ɪnˈkrɪpʃən/	n. 加密	The app uses encryption to protect messages.
+firewall	/ˈfaɪrˌwɔl/	n. 防火墙	The firewall filters incoming traffic.
+permission	/pərˈmɪʃən/	n. 权限	The app asks for camera permission.
+patch	/pætʃ/	n. 补丁；v. 修补	The patch fixes a display bug.
+unit test	/ˈjunɪt test/	n. 单元测试	I wrote a unit test for the parser.
+merge	/mɜrdʒ/	v. 合并代码或分支	We can merge the changes after review.
+commit	/kəˈmɪt/	v. 提交更改；n. 一次提交	This commit adds a search box.
+refactor	/riˈfæktər/	v. 重构代码	We plan to refactor the search module.
+artificial intelligence	/ˌɑrtəˈfɪʃəl ɪnˈtelədʒəns/	n. 人工智能	She studies artificial intelligence.
+machine learning	/məˈʃin ˈlɜrnɪŋ/	n. 机器学习	The team uses machine learning to sort photos.
+deep learning	/dip ˈlɜrnɪŋ/	n. 深度学习	Deep learning often requires large datasets.
+neural network	/ˈnʊrəl ˈnetˌwɜrk/	n. 神经网络	The neural network detects faces.
+dataset	/ˈdeɪtəˌset/	n. 数据集	The dataset contains a thousand samples.
+feature	/ˈfitʃər/	n. 特征；软件功能	The model uses age as a feature.
+label	/ˈleɪbəl/	n. 标签；标注结果	Each image has a category label.
+training	/ˈtreɪnɪŋ/	n. 模型训练	Training took two hours.
+inference	/ˈɪnfərəns/	n. 推断；模型推理	Inference runs on the device.
+classification	/ˌklæsəfəˈkeɪʃən/	n. 分类	Image classification is a common task.
+regression	/rɪˈɡreʃən/	n. 回归分析；回归预测	We used regression to predict prices.
+clustering	/ˈklʌstərɪŋ/	n. 聚类	Clustering groups similar items together.
+supervised learning	/ˈsupərˌvaɪzd ˈlɜrnɪŋ/	n. 监督学习	Supervised learning uses labeled examples.
+reinforcement learning	/ˌriɪnˈfɔrsmənt ˈlɜrnɪŋ/	n. 强化学习	Rewards guide reinforcement learning.
+overfitting	/ˌoʊvərˈfɪtɪŋ/	n. 过拟合	A simpler model reduced overfitting.
+generalization	/ˌdʒenərələˈzeɪʃən/	n. 泛化；泛化能力	We test generalization on unseen data.
+loss function	/lɔs ˈfʌŋkʃən/	n. 损失函数	The loss function measures prediction errors.
+gradient	/ˈɡreɪdiənt/	n. 梯度	The optimizer uses the gradient.
+learning rate	/ˈlɜrnɪŋ reɪt/	n. 学习率	We lowered the learning rate.
+batch	/bætʃ/	n. 一批样本；批次	Each batch contains 32 images.
+epoch	/ˈepək/	n. 遍历训练集一次的训练轮次	One epoch covers the entire training set.
+weight	/weɪt/	n. 权重	Training changes the weight of each connection.
+bias	/ˈbaɪəs/	n. 偏置；偏差；偏见	The dataset shows a sampling bias.
+accuracy	/ˈækjərəsi/	n. 准确率；预测正确的样本占比	The classifier reached 95 percent accuracy.
+precision	/prɪˈsɪʒən/	n. 精确率；查准率	Fewer false positives can improve precision.
+recall	/ˈriˌkɔl/	n. 召回率；查全率	Higher recall means fewer missed cases.
+vector	/ˈvektər/	n. 向量	A vector represents each document.
+embedding	/ɪmˈbedɪŋ/	n. 嵌入；向量化表示	The model produces an embedding for each word.
+token	/ˈtoʊkən/	n. 词元；令牌	A token can be part of a word.
+language model	/ˈlæŋɡwɪdʒ ˈmɑdəl/	n. 语言模型	The language model predicts the next token.
+prompt	/prɑmpt/	n. 提示词；输入指令	The prompt includes a short example.
+fine-tuning	/ˌfaɪnˈtunɪŋ/	n. 微调；在已有模型上继续训练	Fine-tuning improved translation quality.

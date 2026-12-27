@@ -1,0 +1,102 @@
+QuietWords 内置考试词表来源与许可
+
+这些词表供日常自学参考，不代表考试机构发布的最新大纲或完整考试范围。
+同一个词可在多本书中出现。卡片通常只显示一种常见读音，部分多音词在释义中补注其他读音。
+
+四级 cet4.tsv   3,847 词
+六级 cet6.tsv   5,403 词
+托福 toefl.tsv  6,972 词
+
+三本新增词表根据 ECDICT 词典中对应的 cet4、cet6、toefl 标签选词。
+统一了少数误拼和异体词的拼写，合并书内重复项，去掉少量生僻旧拼。
+中文释义由 ECDICT 的 translation 字段筛选、清洗、简化并补充常用义。
+美式音标由 CMUdict 的 ARPAbet 发音数据转成宽式国际音标。
+缺失的读音、部分复合词和多音词另行补充或修订。
+
+ECDICT
+https://github.com/skywind3000/ECDICT
+ecdict.csv SHA-256 d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc
+
+CMU Pronouncing Dictionary
+https://github.com/cmusphinx/cmudict
+cmudict.dict SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22
+
+雅思 ielts.tsv  5,040 词
+
+保留 QuietWords 第一版词目。旧版按 ECDICT 的 ielts 标签选词，
+音标和释义参考 qwerty-learner 的公开词库及项目原有补录。
+本版修正部分误译、杂项标记和音标，补充常用义，压缩部分冗长释义。
+ielts_previous.tsv 仅供升级时识别旧版内容，并非额外词库。
+https://github.com/RealKai42/qwerty-learner
+https://github.com/kajweb/dict
+
+QuietWords 的 MIT 许可适用于原创程序代码。词表涉及的第三方材料保留其原许可。
+雅思词表与旧版比对文件中来自 qwerty-learner 的部分按上游 GPL-3.0 提供。
+上游许可原文见同目录 qwerty-learner-LICENSE.txt。
+2026-12-27 版本对雅思词表作了上述修订，原始比对数据保存在 ielts_previous.tsv。
+https://github.com/RealKai42/qwerty-learner/blob/master/LICENSE
+
+-------------------------------------------------------------------------------
+ECDICT
+https://github.com/skywind3000/ECDICT/blob/master/LICENSE
+
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+-------------------------------------------------------------------------------
+CMU Pronouncing Dictionary
+https://github.com/cmusphinx/cmudict/blob/master/LICENSE
+
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+   The contents of this file are deemed to be source code.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in
+   the documentation and/or other materials provided with the
+   distribution.
+
+This work was supported in part by funding from the Defense Advanced
+Research Projects Agency, the Office of Naval Research and the National
+Science Foundation of the United States of America, and by member
+companies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge
+the contributions of many volunteers to the expansion and improvement of
+this dictionary.
+
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND
+ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY
+NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
